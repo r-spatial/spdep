@@ -37,9 +37,9 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 ### Other Restrictions
 
-No contributions using any form of artificial intelligence or large language model output are accepted in any form. LLM-based issues will always be closed without review.
+No contributions using any form of artificial intelligence or large language model output are accepted without the author (will full affiliation) taking full responsibility for the proposed changes, meaning that every line has been checked by the human author, and for interacting with maintainers in a timely fashion (reply in < 12 hours). LLM-based issues without clearly motivating minimal reproducible examples will always be closed without review. All LLM-based push requests not based on issues that have been subject to close and timely interaction with maintainers will be closed without review. Three PRs not meeting these requirements will result in a permanent ban.
 
-1. **No AI/LLM** Any use of artificial intelligence or large language models in any contributions, such as issues or pull requests.
+1. **No AI/LLM** Any use of artificial intelligence or large language models in any contributions, such as issues or pull requests, subject to the accommodation above.
 2. **Misleading identity.** Impersonating someone else for any reason, or pretending to be someone else to evade enforcement actions.
 3. **Failing to credit sources.** Not properly crediting the sources of content you contribute.
 4. **Promotional materials**. Sharing marketing or other commercial content in a way that is outside the norms of the community.
