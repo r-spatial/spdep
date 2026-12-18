@@ -234,7 +234,8 @@ localmoran.sad <- function (model, select, nb, glist = NULL, style = "W",
                 zero.policy, M1, M2, tol.bounds, tol, maxiter,
                 alternative, u, utu, X)})
         } else {
-            assign("m", , envir=env)
+            assign("m", m, envir=env) # corrected
+                        # #189 thanks to Henrik Bengtsson 2026-12-18
             parallel::clusterExport(cl, varlist=c("B", "select", "style",
                 "n", "D", "a", "zero.policy", "alternative", "u", "utu", "m"),
                 envir=env)

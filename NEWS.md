@@ -1,4 +1,8 @@
-# Version 1.4-3 (development)
+# Version 1.4-4 (development)
+
+* #189 Henrik Bengtsson found a long-neglected `assign` with missing value in parallelization code in `localmoran.sad`.
+
+# Version 1.4-3 (2026-11-22)
 
 * #185 Quoc Hoang Nguyen kindly reported that one-sided local permutation tests reversed the meaning of less and greater, for example in `localmoran_perm` and elsewhere, where `probs_lut` was used. In most cases, default two-sided permutation tests were used, so the only output affected would be when a user chose a non-default alternative argument value. A test was added to check that analytical and permutation p-values are correctly correlated.
 
