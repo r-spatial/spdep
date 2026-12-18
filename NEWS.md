@@ -1,5 +1,7 @@
 # Version 1.4-4 (development)
 
+* `LOSH.mc` now uses the cluster set by `set.ClusterOption()` instead of always creating (and stopping) its own cluster, like other functions supporting parallel processing do.
+
 * #189 Henrik Bengtsson found a long-neglected `assign` with missing value in parallelization code in `localmoran.sad`.
 
 # Version 1.4-3 (2026-11-22)
