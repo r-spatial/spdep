@@ -49,23 +49,12 @@ LOSH.mc <- function(x, listw, a = 2, nsim = 99, zero.policy = attr(listw, "zero.
     var[curr_i] <- data[curr_i]
     return(LOSH(x = var, ...)[curr_i,"Hi"])
   }
-  cores <- get.coresOption()
-  if (is.null(cores)) {
-    parallel <- "no"
-  }
-  else {
-    parallel <- ifelse(get.mcOption(), "multicore", "snow")
-  }
-  ncpus <- ifelse(is.null(cores), 1L, cores)
-  cl <- NULL
+  p_setup <- parallel_setup(NULL)
+  parallel <- p_setup$parallel
+  ncpus <- p_setup$ncpus
+  cl <- p_setup$cl
   if (parallel == "snow") {
-    cl <- parallel::makeCluster(get.coresOption())
     parallel::clusterExport(cl, list("LOSH", "lag.listw"), envir = environment())
-    on.exit(parallel::stopCluster(cl))
-    if (is.null(cl)) {
-      parallel <- "no"
-      warning("no cluster in ClusterOption, parallel set to no")
-    }
   }
 
   pvals <- numeric(length = length(x))
